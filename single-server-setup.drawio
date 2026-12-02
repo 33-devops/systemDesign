@@ -383,7 +383,7 @@
         <mxCell id="yu4TD8DsMtdxguwvp5TO-4" parent="1" style="whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF,#0066CC);strokeColor=light-dark(#000000,#3333FF);" value="" vertex="1">
           <mxGeometry height="40" width="420" x="490" y="40" as="geometry" />
         </mxCell>
-        <mxCell id="yu4TD8DsMtdxguwvp5TO-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="WEB / DATA TIER SPLIT [+ Horizontal scaling behind a load balancer]&lt;div&gt;NOTE: Still single points of failure [SPOFs]: one load-balancer one database&lt;/div&gt;" vertex="1">
+        <mxCell id="yu4TD8DsMtdxguwvp5TO-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="WEB / DATA TIER SPLIT [+ Horizontal scaling behind a load balancer]&lt;div&gt;NOTE: Removing single points of failure [SPOFs]&lt;/div&gt;" vertex="1">
           <mxGeometry height="30" width="410" x="495" y="45" as="geometry" />
         </mxCell>
         <mxCell id="yu4TD8DsMtdxguwvp5TO-6" parent="1" style="html=1;verticalLabelPosition=bottom;align=center;labelBackgroundColor=#ffffff;verticalAlign=top;strokeWidth=2;strokeColor=#0080F0;shadow=0;dashed=0;shape=mxgraph.ios7.icons.smartphone;labelPerimeter=1;" value="" vertex="1">
