@@ -507,10 +507,10 @@
         <mxCell id="yu4TD8DsMtdxguwvp5TO-50" edge="1" parent="1" source="yu4TD8DsMtdxguwvp5TO-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;innerLoopWaypoints=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontFamily=Helvetica;fontSize=12;fontColor=#147EBA;fontStyle=0;defaultLabelBackgroundColor=page;labelPadding=0 4;elbow=vertical;" target="yu4TD8DsMtdxguwvp5TO-3">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="yu4TD8DsMtdxguwvp5TO-53" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="DNS / Virtual IP&lt;div&gt;[Failover]&lt;/div&gt;" vertex="1">
-          <mxGeometry height="30" width="60" x="471.79999999999995" y="323.57" as="geometry" />
+        <mxCell id="yu4TD8DsMtdxguwvp5TO-53" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="DNS / Virtual IP&lt;div&gt;[Floating]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="308.99999999999994" y="338" as="geometry" />
         </mxCell>
-        <mxCell id="yu4TD8DsMtdxguwvp5TO-54" edge="1" parent="1" source="yu4TD8DsMtdxguwvp5TO-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.041;entryY=0.409;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Helvetica;fontSize=12;fontColor=#147EBA;fontStyle=0;defaultLabelBackgroundColor=page;labelPadding=0 4;elbow=vertical;" target="yu4TD8DsMtdxguwvp5TO-9">
+        <mxCell id="yu4TD8DsMtdxguwvp5TO-54" edge="1" parent="1" source="yu4TD8DsMtdxguwvp5TO-8" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.041;entryY=0.409;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Helvetica;fontSize=12;fontColor=#147EBA;fontStyle=0;defaultLabelBackgroundColor=page;labelPadding=0 4;elbow=vertical;startArrow=classic;startFill=1;edgeStyle=orthogonalEdgeStyle;" target="yu4TD8DsMtdxguwvp5TO-9">
           <mxGeometry relative="1" x="-0.0058" as="geometry" />
         </mxCell>
         <mxCell id="yu4TD8DsMtdxguwvp5TO-56" edge="1" parent="1" source="yu4TD8DsMtdxguwvp5TO-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.507;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.502;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Helvetica;fontSize=12;fontColor=#147EBA;fontStyle=0;defaultLabelBackgroundColor=page;labelPadding=0 4;elbow=vertical;" target="yu4TD8DsMtdxguwvp5TO-13">
