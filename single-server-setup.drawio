@@ -401,7 +401,7 @@
         <mxCell id="yu4TD8DsMtdxguwvp5TO-10" edge="1" parent="1" source="yu4TD8DsMtdxguwvp5TO-13" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.85;exitY=0.14;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;fontFamily=Helvetica;fontSize=12;fontColor=#147EBA;fontStyle=0;defaultLabelBackgroundColor=page;labelPadding=0 4;elbow=vertical;" target="yu4TD8DsMtdxguwvp5TO-22">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="yu4TD8DsMtdxguwvp5TO-11" edge="1" parent="1" source="yu4TD8DsMtdxguwvp5TO-13" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.504;exitDx=0;exitDy=0;exitPerimeter=0;fontFamily=Helvetica;fontSize=12;fontColor=#147EBA;fontStyle=0;defaultLabelBackgroundColor=page;labelPadding=0 4;elbow=vertical;">
+        <mxCell id="yu4TD8DsMtdxguwvp5TO-11" edge="1" parent="1" source="yu4TD8DsMtdxguwvp5TO-13" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.504;exitDx=0;exitDy=0;exitPerimeter=0;fontFamily=Helvetica;fontSize=12;fontColor=#147EBA;fontStyle=0;defaultLabelBackgroundColor=page;labelPadding=0 4;elbow=vertical;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="yu4TD8DsMtdxguwvp5TO-23">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="860" y="331.64" as="targetPoint" />
           </mxGeometry>
@@ -410,7 +410,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="yu4TD8DsMtdxguwvp5TO-13" parent="1" style="aspect=fixed;html=1;align=center;shadow=0;dashed=0;fillColor=#FF6A00;strokeColor=none;shape=mxgraph.alibaba_cloud.alb_application_load_balancer_02;perimeter=ellipsePerimeter;" value="" vertex="1">
-          <mxGeometry height="109.6" width="109.6" x="652" y="276.4" as="geometry" />
+          <mxGeometry height="109.6" width="109.6" x="652" y="269.4" as="geometry" />
         </mxCell>
         <mxCell id="yu4TD8DsMtdxguwvp5TO-14" edge="1" parent="1" source="yu4TD8DsMtdxguwvp5TO-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.95;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.078;entryY=0.406;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Helvetica;fontSize=12;fontColor=#147EBA;fontStyle=0;defaultLabelBackgroundColor=page;labelPadding=0 4;elbow=vertical;" target="yu4TD8DsMtdxguwvp5TO-8">
           <mxGeometry relative="1" as="geometry" />
@@ -510,6 +510,12 @@
             <mxPoint x="978" y="467" as="sourcePoint" />
             <mxPoint x="1024" y="400" as="targetPoint" />
           </mxGeometry>
+        </mxCell>
+        <mxCell id="yu4TD8DsMtdxguwvp5TO-45" parent="1" style="aspect=fixed;html=1;align=center;shadow=0;dashed=0;fillColor=#FF6A00;strokeColor=none;shape=mxgraph.alibaba_cloud.alb_application_load_balancer_02;perimeter=ellipsePerimeter;" value="" vertex="1">
+          <mxGeometry height="109.6" width="109.6" x="651" y="429" as="geometry" />
+        </mxCell>
+        <mxCell id="yu4TD8DsMtdxguwvp5TO-46" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Load balancer - 203.0.113.10&lt;div&gt;[Algorithm + health checks]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="160" x="619" y="540.6" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
