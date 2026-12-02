@@ -467,7 +467,7 @@
         <mxCell id="yu4TD8DsMtdxguwvp5TO-37" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Data tier" vertex="1">
           <mxGeometry height="30" width="60" x="960" y="117" as="geometry" />
         </mxCell>
-        <mxCell id="yu4TD8DsMtdxguwvp5TO-38" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Replica&lt;div&gt;[Read + Failover]&lt;/div&gt;" vertex="1">
+        <mxCell id="yu4TD8DsMtdxguwvp5TO-38" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Replica [Failover · can serve reads]" vertex="1">
           <mxGeometry height="30" width="109.6" x="1018.21" y="503" as="geometry" />
         </mxCell>
         <mxCell id="yu4TD8DsMtdxguwvp5TO-40" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Helvetica;fontSize=12;fontColor=#147EBA;fontStyle=0;defaultLabelBackgroundColor=page;labelPadding=0 4;elbow=vertical;startArrow=classic;startFill=1;" target="yu4TD8DsMtdxguwvp5TO-23">
@@ -507,8 +507,8 @@
         <mxCell id="yu4TD8DsMtdxguwvp5TO-50" edge="1" parent="1" source="yu4TD8DsMtdxguwvp5TO-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;innerLoopWaypoints=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontFamily=Helvetica;fontSize=12;fontColor=#147EBA;fontStyle=0;defaultLabelBackgroundColor=page;labelPadding=0 4;elbow=vertical;" target="yu4TD8DsMtdxguwvp5TO-3">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="yu4TD8DsMtdxguwvp5TO-53" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="DNS / Virtual IP&lt;div&gt;[Floating]&lt;/div&gt;" vertex="1">
-          <mxGeometry height="30" width="60" x="308.99999999999994" y="338" as="geometry" />
+        <mxCell id="yu4TD8DsMtdxguwvp5TO-53" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="DNS → Virtual IP [floating: moves to the healthy LB]" vertex="1">
+          <mxGeometry height="30" width="82" x="471.8" y="315" as="geometry" />
         </mxCell>
         <mxCell id="yu4TD8DsMtdxguwvp5TO-54" edge="1" parent="1" source="yu4TD8DsMtdxguwvp5TO-8" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.041;entryY=0.409;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Helvetica;fontSize=12;fontColor=#147EBA;fontStyle=0;defaultLabelBackgroundColor=page;labelPadding=0 4;elbow=vertical;startArrow=classic;startFill=1;edgeStyle=orthogonalEdgeStyle;" target="yu4TD8DsMtdxguwvp5TO-9">
           <mxGeometry relative="1" x="-0.0058" as="geometry" />
