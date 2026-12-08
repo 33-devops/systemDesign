@@ -596,7 +596,7 @@
         <mxCell id="fpNS3E7GaIdqCytEPzcV-7" parent="1" style="shape=image;html=1;verticalAlign=top;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;imageAspect=0;aspect=fixed;image=https://icons.diagrams.net/assets/databases/1/Databases.svg;labelPerimeter=1;" value="" vertex="1">
           <mxGeometry height="136.99" width="110" x="753" y="274.32" as="geometry" />
         </mxCell>
-        <mxCell id="fpNS3E7GaIdqCytEPzcV-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="2. Scale vertical" vertex="1">
+        <mxCell id="fpNS3E7GaIdqCytEPzcV-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="2. Scale vertically" vertex="1">
           <mxGeometry height="30" width="240" x="690" y="87" as="geometry" />
         </mxCell>
         <mxCell id="fpNS3E7GaIdqCytEPzcV-9" edge="1" parent="1" source="fpNS3E7GaIdqCytEPzcV-10" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="fpNS3E7GaIdqCytEPzcV-7">
@@ -678,10 +678,10 @@
           <mxGeometry height="30" width="82" x="951" y="724.8" as="geometry" />
         </mxCell>
         <mxCell id="fpNS3E7GaIdqCytEPzcV-42" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=15;" value="&lt;span style=&quot;font-size: 11px;&quot;&gt;⚠&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;ALL reads&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;&amp;nbsp;→ replica: 7.7k RPS [slower] + 200 s lag. Reads split 50/50: 15.6k RPS.&lt;/span&gt;" vertex="1">
-          <mxGeometry height="30" width="187" x="124" y="759.1" as="geometry" />
+          <mxGeometry height="59.1" width="187" x="124" y="742" as="geometry" />
         </mxCell>
         <mxCell id="fpNS3E7GaIdqCytEPzcV-43" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=15;" value="&lt;span style=&quot;font-size: 11px;&quot;&gt;Shard only when writes exceed&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;~ 1.5k&lt;/span&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;/s on one box - corss-shard queries + resharding are hard.&lt;/span&gt;" vertex="1">
-          <mxGeometry height="30" width="187" x="653" y="758" as="geometry" />
+          <mxGeometry height="71.1" width="187" x="653" y="733.9" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
