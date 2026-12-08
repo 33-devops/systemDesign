@@ -686,6 +686,9 @@
         <mxCell id="fpNS3E7GaIdqCytEPzcV-46" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="&lt;font style=&quot;font-size: 12px;&quot;&gt;CREDIT: &quot;Benchmark data: Hayk Simonyan - Learn System Design [YouTube]&quot;&lt;/font&gt;" vertex="1">
           <mxGeometry height="30" width="481" x="311" y="786" as="geometry" />
         </mxCell>
+        <mxCell id="PSpEmjicIpWCsHNfCQUJ-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;strong&gt;&quot;1 bad query: 846 → 21k RPS after fix&quot;&lt;/strong&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="367" y="270" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
