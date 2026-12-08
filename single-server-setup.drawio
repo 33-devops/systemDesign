@@ -556,7 +556,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="CW0KVB9qq7rmkjSNV4Jr" name="Page-5">
-    <mxGraphModel dx="1319" dy="928" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+    <mxGraphModel dx="1152" dy="810" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -566,7 +566,7 @@
         <mxCell id="bzEyRPSE4OFmPUNbWROk-3" parent="1" style="shape=image;html=1;verticalAlign=top;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;imageAspect=0;aspect=fixed;image=https://icons.diagrams.net/assets/databases/1/Databases.svg;labelPerimeter=1;" value="" vertex="1">
           <mxGeometry height="109.6" width="88.01" x="264" y="289.00000000000006" as="geometry" />
         </mxCell>
-        <mxCell id="bzEyRPSE4OFmPUNbWROk-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=14;" value="1. Fix queries + RAM" vertex="1">
+        <mxCell id="bzEyRPSE4OFmPUNbWROk-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="1. Fix queries + RAM" vertex="1">
           <mxGeometry height="30" width="240" x="186" y="83" as="geometry" />
         </mxCell>
         <mxCell id="jiACUpnKDBsgR9HsmX4K-1" parent="1" style="whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF,#0066CC);strokeColor=light-dark(#000000,#3333FF);" value="" vertex="1">
@@ -581,13 +581,13 @@
         <mxCell id="fpNS3E7GaIdqCytEPzcV-1" parent="1" style="image;aspect=fixed;perimeter=ellipsePerimeter;html=1;align=center;shadow=0;dashed=0;fontColor=#4277BB;labelBackgroundColor=default;fontSize=12;spacingTop=3;image=img/lib/ibm/applications/app_server.svg;labelPerimeter=1;" value="" vertex="1">
           <mxGeometry height="100" width="100" x="256" y="144.5" as="geometry" />
         </mxCell>
-        <mxCell id="fpNS3E7GaIdqCytEPzcV-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="APP Server&amp;nbsp;" vertex="1">
+        <mxCell id="fpNS3E7GaIdqCytEPzcV-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=13;" value="APP Server&amp;nbsp;" vertex="1">
           <mxGeometry height="30" width="82" x="264" y="121.5" as="geometry" />
         </mxCell>
-        <mxCell id="fpNS3E7GaIdqCytEPzcV-3" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;fontStyle=0;fontColor=#333333;" value="~8.5k RPS @ 100M posts&lt;br&gt;bottleneck: RAM (hot set&lt;br&gt;13 GB &amp;gt; 8 GB) · $124/mo" vertex="1">
+        <mxCell id="fpNS3E7GaIdqCytEPzcV-3" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=13;fontStyle=0;fontColor=default;" value="~8.5k RPS @ 100M posts&lt;br&gt;bottleneck: RAM (hot set&lt;br&gt;13 GB &amp;gt; 8 GB) · $124/mo" vertex="1">
           <mxGeometry height="49" width="174" x="219" y="403.5" as="geometry" />
         </mxCell>
-        <mxCell id="fpNS3E7GaIdqCytEPzcV-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;rounded=0;fontSize=12;" value="Primary: 4vCPU / 8GB" vertex="1">
+        <mxCell id="fpNS3E7GaIdqCytEPzcV-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;rounded=0;fontSize=13;" value="Primary: 4vCPU / 8GB" vertex="1">
           <mxGeometry height="30" width="82" x="270.01" y="328.8" as="geometry" />
         </mxCell>
         <mxCell id="fpNS3E7GaIdqCytEPzcV-6" parent="1" style="whiteSpace=wrap;html=1;fillColor=none;strokeColor=light-dark(#000000,#97D077);" value="" vertex="1">
@@ -596,7 +596,7 @@
         <mxCell id="fpNS3E7GaIdqCytEPzcV-7" parent="1" style="shape=image;html=1;verticalAlign=top;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;imageAspect=0;aspect=fixed;image=https://icons.diagrams.net/assets/databases/1/Databases.svg;labelPerimeter=1;" value="" vertex="1">
           <mxGeometry height="136.99" width="110" x="753" y="274.32" as="geometry" />
         </mxCell>
-        <mxCell id="fpNS3E7GaIdqCytEPzcV-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=14;" value="2. Scale vertical" vertex="1">
+        <mxCell id="fpNS3E7GaIdqCytEPzcV-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="2. Scale vertical" vertex="1">
           <mxGeometry height="30" width="240" x="690" y="87" as="geometry" />
         </mxCell>
         <mxCell id="fpNS3E7GaIdqCytEPzcV-9" edge="1" parent="1" source="fpNS3E7GaIdqCytEPzcV-10" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="fpNS3E7GaIdqCytEPzcV-7">
@@ -605,13 +605,13 @@
         <mxCell id="fpNS3E7GaIdqCytEPzcV-10" parent="1" style="image;aspect=fixed;perimeter=ellipsePerimeter;html=1;align=center;shadow=0;dashed=0;fontColor=#4277BB;labelBackgroundColor=default;fontSize=12;spacingTop=3;image=img/lib/ibm/applications/app_server.svg;labelPerimeter=1;" value="" vertex="1">
           <mxGeometry height="100" width="100" x="760" y="148.5" as="geometry" />
         </mxCell>
-        <mxCell id="fpNS3E7GaIdqCytEPzcV-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="APP Server&amp;nbsp;" vertex="1">
+        <mxCell id="fpNS3E7GaIdqCytEPzcV-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=13;" value="APP Server&amp;nbsp;" vertex="1">
           <mxGeometry height="30" width="82" x="768" y="125.5" as="geometry" />
         </mxCell>
-        <mxCell id="fpNS3E7GaIdqCytEPzcV-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;rounded=0;fontSize=12;" value="Primary: 8vCPU / 16GB" vertex="1">
-          <mxGeometry height="30" width="82" x="774.01" y="332.79999999999995" as="geometry" />
+        <mxCell id="fpNS3E7GaIdqCytEPzcV-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;rounded=0;fontSize=13;" value="Primary: 8vCPU / 16GB" vertex="1">
+          <mxGeometry height="30" width="88.01" x="768" y="332.8" as="geometry" />
         </mxCell>
-        <mxCell id="fpNS3E7GaIdqCytEPzcV-13" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;fontStyle=0;fontColor=#333333;" value="~30k RPS · $248/mo&lt;br&gt;hot set fits in RAM&lt;br&gt;⚠ still one machine (SPOF)" vertex="1">
+        <mxCell id="fpNS3E7GaIdqCytEPzcV-13" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=13;fontStyle=0;fontColor=default;" value="~30k RPS · $248/mo&lt;br&gt;hot set fits in RAM&lt;br&gt;⚠ still one machine (SPOF)" vertex="1">
           <mxGeometry height="49" width="187" x="721.51" y="407.5" as="geometry" />
         </mxCell>
         <mxCell id="fpNS3E7GaIdqCytEPzcV-14" parent="1" style="whiteSpace=wrap;html=1;fillColor=none;strokeColor=light-dark(#000000,#97D077);" value="" vertex="1">
@@ -635,7 +635,7 @@
         <mxCell id="fpNS3E7GaIdqCytEPzcV-17" parent="1" style="image;aspect=fixed;perimeter=ellipsePerimeter;html=1;align=center;shadow=0;dashed=0;fontColor=#4277BB;labelBackgroundColor=default;fontSize=12;spacingTop=3;image=img/lib/ibm/applications/app_server.svg;labelPerimeter=1;" value="" vertex="1">
           <mxGeometry height="100" width="100" x="132" y="612.5" as="geometry" />
         </mxCell>
-        <mxCell id="fpNS3E7GaIdqCytEPzcV-18" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="APP Server&amp;nbsp;" vertex="1">
+        <mxCell id="fpNS3E7GaIdqCytEPzcV-18" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=13;" value="APP Server&amp;nbsp;" vertex="1">
           <mxGeometry height="30" width="82" x="141" y="582.5" as="geometry" />
         </mxCell>
         <mxCell id="fpNS3E7GaIdqCytEPzcV-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;3. Add replica: Share READs&lt;/font&gt;" vertex="1">
@@ -646,9 +646,6 @@
         </mxCell>
         <mxCell id="fpNS3E7GaIdqCytEPzcV-25" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=16;" value="Replica: 50% Reads" vertex="1">
           <mxGeometry height="30" width="60" x="420" y="740" as="geometry" />
-        </mxCell>
-        <mxCell id="fpNS3E7GaIdqCytEPzcV-26" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;fontStyle=0;fontColor=#333333;" value="~15.6k RPS · $248/mo&lt;br&gt;all reads → replica = SLOWER&lt;br&gt;(~7.7k, 200 s lag)" vertex="1">
-          <mxGeometry height="49" width="201" x="102" y="745.6" as="geometry" />
         </mxCell>
         <mxCell id="fpNS3E7GaIdqCytEPzcV-27" parent="1" style="whiteSpace=wrap;html=1;fillColor=none;strokeColor=light-dark(#000000,#97D077);" value="" vertex="1">
           <mxGeometry height="295" width="400" x="640" y="515" as="geometry" />
@@ -668,7 +665,7 @@
         <mxCell id="fpNS3E7GaIdqCytEPzcV-32" parent="1" style="image;aspect=fixed;perimeter=ellipsePerimeter;html=1;align=center;shadow=0;dashed=0;fontColor=#4277BB;labelBackgroundColor=default;fontSize=12;spacingTop=3;image=img/lib/ibm/applications/app_server.svg;labelPerimeter=1;" value="" vertex="1">
           <mxGeometry height="100" width="100" x="670" y="612.5" as="geometry" />
         </mxCell>
-        <mxCell id="fpNS3E7GaIdqCytEPzcV-33" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="APP Server / shard router&amp;nbsp;" vertex="1">
+        <mxCell id="fpNS3E7GaIdqCytEPzcV-33" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=13;" value="APP Server / shard router&amp;nbsp;" vertex="1">
           <mxGeometry height="30" width="82" x="679" y="572.5" as="geometry" />
         </mxCell>
         <mxCell id="fpNS3E7GaIdqCytEPzcV-34" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;4. Shard [Last resort]&lt;/font&gt;" vertex="1">
@@ -680,8 +677,11 @@
         <mxCell id="fpNS3E7GaIdqCytEPzcV-38" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=16;" value="Shard-2: Users N-Z" vertex="1">
           <mxGeometry height="30" width="82" x="951" y="724.8" as="geometry" />
         </mxCell>
-        <mxCell id="fpNS3E7GaIdqCytEPzcV-39" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;fontStyle=0;fontColor=#333333;" value="splits WRITES (~1.5k/s limit&lt;br&gt;per $124 box) · cross-shard&lt;br&gt;queries + resharding are hard" vertex="1">
-          <mxGeometry height="49" width="208" x="648.01" y="745.6" as="geometry" />
+        <mxCell id="fpNS3E7GaIdqCytEPzcV-42" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=15;" value="&lt;span style=&quot;font-size: 11px;&quot;&gt;⚠&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;ALL reads&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;&amp;nbsp;→ replica: 7.7k RPS [slower] + 200 s lag. Reads split 50/50: 15.6k RPS.&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="187" x="124" y="759.1" as="geometry" />
+        </mxCell>
+        <mxCell id="fpNS3E7GaIdqCytEPzcV-43" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=15;" value="&lt;span style=&quot;font-size: 11px;&quot;&gt;Shard only when writes exceed&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;~ 1.5k&lt;/span&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;/s on one box - corss-shard queries + resharding are hard.&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="187" x="653" y="758" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
