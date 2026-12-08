@@ -683,6 +683,9 @@
         <mxCell id="fpNS3E7GaIdqCytEPzcV-43" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=15;" value="&lt;span style=&quot;font-size: 11px;&quot;&gt;Shard only when writes exceed&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;~ 1.5k&lt;/span&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;/s on one box - corss-shard queries + resharding are hard.&lt;/span&gt;" vertex="1">
           <mxGeometry height="71.1" width="187" x="653" y="709.9" as="geometry" />
         </mxCell>
+        <mxCell id="fpNS3E7GaIdqCytEPzcV-46" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="&lt;font style=&quot;font-size: 11px;&quot;&gt;CREDIT: &quot;Benchmark data: Hayk Simonyan - Learn System Design [YouTube]&quot;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="481" x="311" y="786" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
