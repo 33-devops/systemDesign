@@ -564,7 +564,7 @@
           <mxGeometry height="336.5" width="240" x="80" y="119" as="geometry" />
         </mxCell>
         <mxCell id="bzEyRPSE4OFmPUNbWROk-3" parent="1" style="shape=image;html=1;verticalAlign=top;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;imageAspect=0;aspect=fixed;image=https://icons.diagrams.net/assets/databases/1/Databases.svg;labelPerimeter=1;" value="" vertex="1">
-          <mxGeometry height="109.6" width="88.01" x="158" y="296.00000000000006" as="geometry" />
+          <mxGeometry height="109.6" width="88.01" x="158" y="292.00000000000006" as="geometry" />
         </mxCell>
         <mxCell id="bzEyRPSE4OFmPUNbWROk-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1. Fix queries + RAM" vertex="1">
           <mxGeometry height="30" width="240" x="80" y="86" as="geometry" />
@@ -575,11 +575,20 @@
         <mxCell id="jiACUpnKDBsgR9HsmX4K-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;div&gt;DATABASE SCALING: The order to apply fixes [results from the benchmark]&lt;/div&gt;" vertex="1">
           <mxGeometry height="30" width="410" x="395" y="35" as="geometry" />
         </mxCell>
+        <mxCell id="fpNS3E7GaIdqCytEPzcV-5" edge="1" parent="1" source="fpNS3E7GaIdqCytEPzcV-1" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="bzEyRPSE4OFmPUNbWROk-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="fpNS3E7GaIdqCytEPzcV-1" parent="1" style="image;aspect=fixed;perimeter=ellipsePerimeter;html=1;align=center;shadow=0;dashed=0;fontColor=#4277BB;labelBackgroundColor=default;fontSize=12;spacingTop=3;image=img/lib/ibm/applications/app_server.svg;labelPerimeter=1;" value="" vertex="1">
           <mxGeometry height="100" width="100" x="150" y="147.5" as="geometry" />
         </mxCell>
         <mxCell id="fpNS3E7GaIdqCytEPzcV-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="APP Server&amp;nbsp;" vertex="1">
           <mxGeometry height="30" width="82" x="158" y="124.5" as="geometry" />
+        </mxCell>
+        <mxCell id="fpNS3E7GaIdqCytEPzcV-3" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=0;fontColor=#333333;" value="~8.5k RPS @ 100M posts&lt;br&gt;bottleneck: RAM (hot set&lt;br&gt;13 GB &amp;gt; 8 GB) · $124/mo" vertex="1">
+          <mxGeometry height="49" width="174" x="113" y="406.5" as="geometry" />
+        </mxCell>
+        <mxCell id="fpNS3E7GaIdqCytEPzcV-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;rounded=0;fontSize=12;" value="Primary: 4vCPU / 8GB" vertex="1">
+          <mxGeometry height="30" width="82" x="164.01" y="331.8" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
